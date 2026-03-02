@@ -1,0 +1,15 @@
+h1,p,img{ border: 2px solid blue;
+     text-align: center;
+     margin: auto;}
+
+     h1{
+
+     }
+     p{
+        text-align: justify;
+        padding: 50px 30px 20px 30px;
+     }
+
+     img{
+        margin-right: 50px; ;
+     }

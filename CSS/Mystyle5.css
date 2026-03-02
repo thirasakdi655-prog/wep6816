@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    background-color: gray;
+}
+#conteiner{
+    width: 90%;
+    margin:5px auto;
+    height: 650px;
+}
+#header{
+    width: 100%;
+    background-color: aqua;
+    height: 45px;     
+    margin-bottom: 3px;
+}
+#link{
+    height: 30px;
+    background-color: yellow;
+    margin-bottom: 3px;
+}
+#content{
+    width: 100%;
+    background-color: orange;
+    height: 500px;
+}
+#footer{
+    height: 50px;
+    background-color:blue ;
+}

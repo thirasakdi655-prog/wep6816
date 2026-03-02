@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        ul{
+            width: 30;
+        }
+        .box{
+            position: relative;
+            border: 1px solid black;
+        }
+        .content{
+            display: none;
+            position: absolute;
+            background-color: white;
+            color: black;
+        }
+        .box:hover .content{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li class="box"> Home work 
+            <ul>
+                <li> การบ้าน1 </li>
+                <li> การบ้าน2 </li>
+                <li> การบ้าน3 </li>
+            </ul>
+        </li>
+        <li class="box"> I Love it </li>
+        <li class="box"> Sport </li>
+        <li class="box"> Game 
+            <ul class="content">
+                <li> เกมต่อสู้ </li>
+                <li> เกมวิ่ง </li>
+            </ul>
+
+        </li>
+    </ul>
+</body>
+</html>
